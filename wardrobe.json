@@ -1,11 +1,20 @@
 [
     {
-        "name": "Пижама",
+        "name": "Куртка",
+        "color": "Синий",
+        "type": "Верх",
+        "material": "Синтетика",
+        "min_temp": 1,
+        "max_temp": 16,
+        "waterproof": false
+    },
+    {
+        "name": "Куртка",
         "color": "Красный",
-        "type": "верх",
-        "material": "синтетика",
-        "min_temp": 20,
-        "max_temp": 30,
+        "type": "Верх",
+        "material": "Мех",
+        "min_temp": -30,
+        "max_temp": 10,
         "waterproof": true
     }
 ]
