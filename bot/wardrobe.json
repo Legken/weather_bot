@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Курта",
+        "color": "Синий",
+        "type": "Верх",
+        "material": "Синтетика",
+        "min_temp": -15,
+        "max_temp": 15,
+        "waterproof": true
+    },
+    {
+        "name": "Пальто",
+        "color": "Синий",
+        "type": "верх",
+        "material": "Ткань",
+        "min_temp": -25,
+        "max_temp": 10,
+        "waterproof": true
+    },
+    {
+        "name": "Штаны",
+        "color": "Черный",
+        "type": "Низ",
+        "material": "Ткань",
+        "min_temp": 0,
+        "max_temp": 15,
+        "waterproof": true
+    },
+    {
+        "name": "Кепка",
+        "color": "Черный",
+        "type": "Кепка",
+        "material": "Ткань",
+        "min_temp": 0,
+        "max_temp": 40,
+        "waterproof": true
+    },
+    {
+        "name": "Носки",
+        "color": "Черный",
+        "type": "Носки",
+        "material": "Ткань",
+        "min_temp": 0,
+        "max_temp": 25,
+        "waterproof": false
+    },
+    {
+        "name": "Шапка",
+        "color": "Черный",
+        "type": "Шапка",
+        "material": "Синтетика",
+        "min_temp": -25,
+        "max_temp": 0,
+        "waterproof": false
+    }
+]

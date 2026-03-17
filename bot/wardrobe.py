@@ -11,7 +11,7 @@ class Wardrobe:
         item = {
             'name': name,
             'color': color,
-            'type': type_,
+            'type': type_.strip().title(),
             'material': material,
             'min_temp': min_temp,
             'max_temp': max_temp,
