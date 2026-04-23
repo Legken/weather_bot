@@ -1,56 +1,162 @@
-[
-    {
-        "name": "Курта",
-        "color": "Синий",
-        "type": "Верх",
-        "material": "Синтетика",
-        "min_temp": -15,
-        "max_temp": 15,
-        "waterproof": true
+{
+    "674327477": {
+        "id": 674327477,
+        "items": [
+            {
+                "id": 1,
+                "name": "Куртка",
+                "color": "Светло-зеленый",
+                "color_family": "green",
+                "color_hue": 120,
+                "type": "Верх",
+                "min_temp": -10,
+                "max_temp": 10,
+                "waterproof": true,
+                "photo_file_id": "AgACAgIAAxkBAAIDEWnqRnnZxh34DKpI9xuOCYUmPWCEAAJTF2sb-f1RSxpN7eHJxS6eAQADAgADdwADOwQ"
+            },
+            {
+                "id": 2,
+                "name": "Меховик",
+                "color": "Темно-зеленый",
+                "color_family": "green",
+                "color_hue": 120,
+                "type": "Верх",
+                "min_temp": -20,
+                "max_temp": 0,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDIWnqRqOLmze0jqZwlAl23h6BV23OAAJVF2sb-f1RS4SiaNSbskCoAQADAgADdwADOwQ"
+            },
+            {
+                "id": 3,
+                "name": "Шлем",
+                "color": "Черный",
+                "color_family": "black",
+                "color_hue": null,
+                "type": "Головной Убор",
+                "min_temp": 10,
+                "max_temp": 30,
+                "waterproof": true,
+                "photo_file_id": "AgACAgIAAxkBAAIDMWnqRs0NlRLfBhFAThdKzfxt-Mi3AAJXF2sb-f1RS8ldkOr4RIcsAQADAgADdwADOwQ"
+            },
+            {
+                "id": 4,
+                "name": "Тюбетейка",
+                "color": "Зеленый",
+                "color_family": "green",
+                "color_hue": 120,
+                "type": "Головной Убор",
+                "min_temp": 15,
+                "max_temp": 30,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDQWnqRxiiv8N2AXV8XM3ZEZoW1T2bAAJZF2sb-f1RSwStnmNZzuSbAQADAgADdwADOwQ"
+            },
+            {
+                "id": 5,
+                "name": "Тюбетейка мини",
+                "color": "Синий",
+                "color_family": "blue",
+                "color_hue": 220,
+                "type": "Головной Убор",
+                "min_temp": 15,
+                "max_temp": 30,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDUWnqRzyNAAFtI1Hihv9XfxNvChr10QACWxdrG_n9UUt82nIDkqM8sgEAAwIAA3cAAzsE"
+            },
+            {
+                "id": 6,
+                "name": "Кардиган",
+                "color": "Черный",
+                "color_family": "black",
+                "color_hue": null,
+                "type": "Верх",
+                "min_temp": 5,
+                "max_temp": 20,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDYWnqR3JJSME3UjWH8ZogIJmlPW8_AAJiF2sb-f1RS9a0WTMSS0ljAQADAgADdwADOwQ"
+            },
+            {
+                "id": 7,
+                "name": "Куртка Y-3",
+                "color": "Красный",
+                "color_family": "red",
+                "color_hue": 0,
+                "type": "Верх",
+                "min_temp": 0,
+                "max_temp": 20,
+                "waterproof": true,
+                "photo_file_id": "AgACAgIAAxkBAAIDcWnqR6FcDu9F1YQobJ-Ck-H-O5SJAAJlF2sb-f1RS-MCLZFvJN0bAQADAgADdwADOwQ"
+            },
+            {
+                "id": 8,
+                "name": "Джинсы",
+                "color": "Черный",
+                "color_family": "black",
+                "color_hue": null,
+                "type": "Низ",
+                "min_temp": 0,
+                "max_temp": 20,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDgWnqR8KHO8lljuLT2pUEBKRqM4AJAAJnF2sb-f1RS3tPGs46gB52AQADAgADdwADOwQ"
+            },
+            {
+                "id": 9,
+                "name": "Брюки",
+                "color": "Коричневый",
+                "color_family": "brown",
+                "color_hue": 28,
+                "type": "Низ",
+                "min_temp": 3,
+                "max_temp": 30,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDkWnqR-AWLaU3H-oH-5wV69m3GfvfAAJoF2sb-f1RSzwzC6Md2tLeAQADAgADdwADOwQ"
+            },
+            {
+                "id": 10,
+                "name": "Кофта адик",
+                "color": "Серый",
+                "color_family": "gray",
+                "color_hue": null,
+                "type": "Верх",
+                "min_temp": 0,
+                "max_temp": 15,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDoWnqR_-i3m_RlWbsCo7pJozkGJaCAAJpF2sb-f1RS5xA-9rZgBUiAQADAgADdwADOwQ"
+            },
+            {
+                "id": 11,
+                "name": "Кофта",
+                "color": "Бежевый",
+                "color_family": "beige",
+                "color_hue": 40,
+                "type": "Верх",
+                "min_temp": 0,
+                "max_temp": 15,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDumnqSCScr43dRdkXP2dfpmp9uv6ZAAJqF2sb-f1RS8-JVKGRF_uyAQADAgADdwADOwQ"
+            },
+            {
+                "id": 12,
+                "name": "Кофта",
+                "color": "Белый",
+                "color_family": "white",
+                "color_hue": null,
+                "type": "Верх",
+                "min_temp": -5,
+                "max_temp": 15,
+                "waterproof": false,
+                "photo_file_id": "AgACAgIAAxkBAAIDymnqSERb2Q7qd0LsGqe2mgVEdJ56AAJsF2sb-f1RSz7pNIdzWPnyAQADAgADdwADOwQ"
+            }
+        ],
+        "weather_location": {
+            "name": "Текущая геолокация (60.1968, 30.5418)",
+            "latitude": 60.196809,
+            "longitude": 30.541762,
+            "source": "telegram_location"
+        }
     },
-    {
-        "name": "Пальто",
-        "color": "Синий",
-        "type": "верх",
-        "material": "Ткань",
-        "min_temp": -25,
-        "max_temp": 10,
-        "waterproof": true
-    },
-    {
-        "name": "Штаны",
-        "color": "Черный",
-        "type": "Низ",
-        "material": "Ткань",
-        "min_temp": 0,
-        "max_temp": 15,
-        "waterproof": true
-    },
-    {
-        "name": "Кепка",
-        "color": "Черный",
-        "type": "Кепка",
-        "material": "Ткань",
-        "min_temp": 0,
-        "max_temp": 40,
-        "waterproof": true
-    },
-    {
-        "name": "Носки",
-        "color": "Черный",
-        "type": "Носки",
-        "material": "Ткань",
-        "min_temp": 0,
-        "max_temp": 25,
-        "waterproof": false
-    },
-    {
-        "name": "Шапка",
-        "color": "Черный",
-        "type": "Шапка",
-        "material": "Синтетика",
-        "min_temp": -25,
-        "max_temp": 0,
-        "waterproof": false
+    "1604359434": {
+        "id": 1604359434,
+        "items": [],
+        "weather_location": null
     }
-]
+}
